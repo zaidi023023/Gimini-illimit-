@@ -1,0 +1,5 @@
+{
+  "name": "Shadow Core Chat",
+  "description": "A powerful, official Gemini API-backed chat interface, replacing the legacy Python script.",
+  "requestFramePermissions": []
+}
